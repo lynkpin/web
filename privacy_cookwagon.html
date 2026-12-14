@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>《王牌餐车》隐私政策 · Cookwagon Privacy Policy</title>
-<meta name="description" content="广州灵品互娱信息科技有限公司《王牌餐车》（Cookwagon）隐私政策，说明我们如何收集、使用、保存、共享和保护您的个人信息，以及您享有的相关权利。">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%231c1915'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='%23e8a33d'>C</text></svg>">
+<meta name="description" content="广州灵品互娱信息科技有限公司《王牌餐车》（Cookwagon）隐私政策，说明我们如何收集、使用、保存和保护您的个人信息，以及您享有的相关权利。">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23182e30'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='%2358989C'>C</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -16,11 +16,11 @@
     --ink:#2A2118;
     --ink-soft:#6B6053;
     --ink-faint:#9A8D7C;
-    --accent:#C8791B;
-    --accent-deep:#9A5410;
-    --accent-soft:#FDF0DC;
-    --line:rgba(93,63,25,.13);
-    --shadow:0 22px 50px -30px rgba(74,46,14,.30),0 8px 18px -12px rgba(74,46,14,.12);
+    --accent:#58989C;
+    --accent-deep:#3D7B7F;
+    --accent-soft:#E7F2F2;
+    --line:rgba(40,95,99,.13);
+    --shadow:0 22px 50px -30px rgba(30,80,84,.30),0 8px 18px -12px rgba(30,80,84,.12);
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
@@ -30,7 +30,7 @@
     background:var(--bg);padding:36px 16px 72px;
     -webkit-font-smoothing:antialiased;
   }
-  ::selection{background:rgba(200,121,27,.20)}
+  ::selection{background:rgba(88,152,156,.20)}
   a{color:inherit}
 
   /* ---------- 语言显示 ---------- */
@@ -39,31 +39,32 @@
 
   /* ---------- 卡片容器 ---------- */
   .page{max-width:900px;margin:0 auto;background:var(--paper);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);overflow:hidden;position:relative}
-  .page::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,#E8A33D,#C8791B 55%,#9A5410);z-index:6}
+  .page::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,#7FB9BC,#58989C 55%,#3D7B7F);z-index:6}
 
   /* ---------- 顶部主视觉 ---------- */
-  .hero{position:relative;min-height:230px;display:flex;align-items:flex-end;padding:44px 48px 40px;color:var(--ink);overflow:hidden;isolation:isolate;background:linear-gradient(135deg,#FFF6E6 0%,#FBE6C4 100%)}
-  .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(520px 260px at 85% -10%,rgba(232,163,61,.30),transparent 70%)}
-  .hero-tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-deep);border:1px solid rgba(200,121,27,.35);border-radius:999px;padding:4px 14px;margin-bottom:14px;background:rgba(255,255,255,.55)}
+  .hero{position:relative;min-height:230px;display:flex;align-items:flex-end;padding:44px 48px 40px;color:var(--ink);overflow:hidden;isolation:isolate;background:linear-gradient(135deg,#EEF7F7 0%,#D7EBEC 100%)}
+  .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(520px 260px at 85% -10%,rgba(127,185,188,.30),transparent 70%)}
+  .hero-tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-deep);border:1px solid rgba(88,152,156,.35);border-radius:999px;padding:4px 14px;margin-bottom:14px;background:rgba(255,255,255,.55)}
   .hero h1{font-size:clamp(26px,4vw,38px);font-weight:700;line-height:1.25;letter-spacing:-.01em;color:var(--ink)}
   .hero h1 .amp{color:var(--accent);padding:0 4px}
   .hero .en-title{font-size:15px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-deep);margin-top:8px}
   .hero p{margin-top:14px;max-width:620px;font-size:13.5px;line-height:1.8;color:var(--ink-soft)}
 
   /* ---------- 语言切换 ---------- */
-  .lang-switch{position:absolute;top:22px;right:26px;z-index:5;display:flex;background:rgba(255,255,255,.75);border:1px solid rgba(200,121,27,.28);border-radius:999px;padding:3px;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+  /* 语言切换已屏蔽，默认中文；如需恢复，将 display:none 改回 flex 并恢复下方 JS 初始化逻辑 */
+  .lang-switch{display:none;position:absolute;top:22px;right:26px;z-index:5;background:rgba(255,255,255,.75);border:1px solid rgba(88,152,156,.28);border-radius:999px;padding:3px;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
   .lang-switch button{border:none;background:none;color:var(--ink-faint);font-family:inherit;font-size:12px;font-weight:700;letter-spacing:.04em;padding:5px 15px;border-radius:999px;cursor:pointer;transition:all .25s}
   .lang-switch button:hover{color:var(--ink)}
-  .lang-switch button.active{background:linear-gradient(135deg,#E8A33D,#C8791B);color:#fff;box-shadow:0 3px 10px -3px rgba(120,66,10,.5)}
+  .lang-switch button.active{background:linear-gradient(135deg,#7FB9BC,#58989C);color:#fff;box-shadow:0 3px 10px -3px rgba(45,95,99,.5)}
 
   /* ---------- 日期条 ---------- */
-  .meta-bar{display:flex;flex-wrap:wrap;gap:12px 40px;background:#FDF7ED;border-bottom:1px solid var(--line);padding:16px 48px;font-size:12.5px;color:var(--ink-faint)}
+  .meta-bar{display:flex;flex-wrap:wrap;gap:12px 40px;background:#F1F8F8;border-bottom:1px solid var(--line);padding:16px 48px;font-size:12.5px;color:var(--ink-faint)}
   .meta-bar b{color:var(--ink-soft);font-weight:600;margin-right:6px}
 
   /* ---------- 章节导航 ---------- */
-  .toc{position:sticky;top:0;z-index:20;display:flex;gap:2px;overflow-x:auto;background:rgba(255,253,249,.94);-webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4);border-bottom:1px solid var(--line);padding:0 14px;scrollbar-width:none}
+  .toc{position:sticky;top:0;z-index:20;display:flex;flex-wrap:wrap;gap:2px;background:rgba(255,253,249,.94);-webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4);border-bottom:1px solid var(--line);padding:0 14px}
   .toc::-webkit-scrollbar{display:none}
-  .toc a{flex:0 0 auto;padding:14px 12px 13px;font-size:12.5px;font-weight:600;color:var(--ink-faint);text-decoration:none;white-space:nowrap;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+  .toc a{flex:0 0 auto;padding:14px 6px 13px;font-size:12.5px;font-weight:600;color:var(--ink-faint);text-decoration:none;white-space:nowrap;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
   .toc a:hover{color:var(--accent-deep)}
   .toc a.active{color:var(--accent-deep);border-bottom-color:var(--accent)}
 
@@ -72,28 +73,28 @@
   .section{margin-bottom:44px;scroll-margin-top:56px}
   .section:last-child{margin-bottom:0}
   .section-title{display:flex;align-items:center;gap:12px;font-size:18px;font-weight:700;color:var(--ink);line-height:1.45;margin-bottom:18px;padding-bottom:14px;border-bottom:1px solid var(--line)}
-  .section-title .num{width:32px;height:32px;flex:none;border-radius:9px;background:var(--accent-soft);border:1px solid rgba(200,121,27,.28);color:var(--accent-deep);font-size:14px;font-weight:700;display:inline-flex;align-items:center;justify-content:center}
+  .section-title .num{width:32px;height:32px;flex:none;border-radius:9px;background:var(--accent-soft);border:1px solid rgba(88,152,156,.28);color:var(--accent-deep);font-size:14px;font-weight:700;display:inline-flex;align-items:center;justify-content:center}
   .sub-title{font-size:15px;font-weight:700;color:var(--accent-deep);margin:24px 0 10px;padding-left:12px;border-left:3px solid var(--accent)}
   .section p{font-size:14px;line-height:1.95;color:var(--ink-soft);margin-bottom:12px}
   .section strong{font-weight:700;color:var(--ink)}
   .section ul,.section ol{list-style:none;margin:10px 0 16px}
-  .section ul li,.section ol li{position:relative;padding:8px 0 8px 24px;font-size:14px;line-height:1.9;color:var(--ink-soft);border-bottom:1px dashed rgba(93,63,25,.13)}
+  .section ul li,.section ol li{position:relative;padding:8px 0 8px 24px;font-size:14px;line-height:1.9;color:var(--ink-soft);border-bottom:1px dashed rgba(40,95,99,.13)}
   .section ul li:last-child,.section ol li:last-child{border-bottom:none}
-  .section ul li::before{content:"";position:absolute;left:4px;top:17px;width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 3px rgba(200,121,27,.14)}
+  .section ul li::before{content:"";position:absolute;left:4px;top:17px;width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 3px rgba(88,152,156,.14)}
   .section ol{counter-reset:item}
   .section ol li{padding-left:30px}
   .section ol li::before{counter-increment:item;content:counter(item);position:absolute;left:0;top:9px;width:19px;height:19px;border-radius:6px;background:var(--accent-soft);color:var(--accent-deep);font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;box-shadow:none}
 
   /* ---------- 提示框 ---------- */
-  .callout{position:relative;background:#FFF9EF;border:1px solid rgba(200,121,27,.22);border-radius:14px;padding:18px 22px;margin:16px 0 20px}
-  .callout::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;border-radius:14px 0 0 14px;background:linear-gradient(180deg,#E8A33D,#9A5410)}
+  .callout{position:relative;background:#F0F8F8;border:1px solid rgba(88,152,156,.22);border-radius:14px;padding:18px 22px;margin:16px 0 20px}
+  .callout::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;border-radius:14px 0 0 14px;background:linear-gradient(180deg,#7FB9BC,#3D7B7F)}
   .callout p{font-size:14px;color:#5C4B34;margin:0;line-height:1.9}
-  .callout.warm{background:#FFF4E3}
+  .callout.warm{background:#EAF4F4}
 
   /* ---------- 信息卡 ---------- */
   .info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin:22px 0 0}
   .info-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;transition:transform .25s,box-shadow .25s,border-color .25s}
-  .info-card:hover{transform:translateY(-2px);border-color:rgba(200,121,27,.45);box-shadow:0 14px 26px -18px rgba(74,46,14,.3)}
+  .info-card:hover{transform:translateY(-2px);border-color:rgba(88,152,156,.45);box-shadow:0 14px 26px -18px rgba(30,80,84,.3)}
   .info-card .lbl{font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-deep);margin-bottom:7px}
   .info-card .val{font-size:13.5px;font-weight:500;color:var(--ink);line-height:1.6}
 
@@ -109,7 +110,7 @@
   /* ---------- 表格 ---------- */
   .table-wrap{overflow-x:auto;margin:16px 0 8px;border:1px solid var(--line);border-radius:12px}
   table{width:100%;border-collapse:collapse;font-size:13px;min-width:560px;background:#fff}
-  th{background:#FDF3E4;color:#6B4415;font-weight:700;text-align:left;padding:12px 16px;border-bottom:1px solid rgba(200,121,27,.24);white-space:nowrap}
+  th{background:#E7F2F2;color:#2F666A;font-weight:700;text-align:left;padding:12px 16px;border-bottom:1px solid rgba(88,152,156,.24);white-space:nowrap}
   td{padding:11px 16px;border-bottom:1px solid var(--line);color:var(--ink-soft);vertical-align:top}
   tr:last-child td{border-bottom:none}
   tbody tr:hover td{background:#FFFCF6}
@@ -117,22 +118,20 @@
   .tag{display:inline-block;font-size:11px;font-weight:700;padding:2px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-deep)}
 
   /* ---------- 联系块 ---------- */
-  .contact{display:flex;align-items:flex-start;gap:16px;background:#FFF9EF;border:1px solid var(--line);border-radius:16px;padding:22px 26px;margin-top:8px}
-  .contact-icon{width:44px;height:44px;flex:none;border-radius:12px;background:var(--accent-soft);border:1px solid rgba(200,121,27,.28);display:flex;align-items:center;justify-content:center}
+  .contact{display:flex;align-items:flex-start;gap:16px;background:#F0F8F8;border:1px solid var(--line);border-radius:16px;padding:22px 26px;margin-top:8px}
+  .contact-icon{width:44px;height:44px;flex:none;border-radius:12px;background:var(--accent-soft);border:1px solid rgba(88,152,156,.28);display:flex;align-items:center;justify-content:center}
   .contact-icon svg{width:21px;height:21px}
   .contact-label{font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-faint);margin-bottom:4px}
   .contact-value{font-size:14.5px;font-weight:600;color:var(--ink);line-height:1.8}
-  .contact-value a{color:var(--accent-deep);text-decoration:none;border-bottom:1px solid rgba(200,121,27,.4)}
+  .contact-value a{color:var(--accent-deep);text-decoration:none;border-bottom:1px solid rgba(88,152,156,.4)}
   .contact-value a:hover{border-bottom-color:var(--accent-deep)}
 
   /* ---------- 页脚 ---------- */
   .foot{background:#2A2118;color:rgba(255,255,255,.62);text-align:center;padding:26px 40px;font-size:12.5px;line-height:1.9}
-  .foot a{color:#F3B959;text-decoration:none;border-bottom:1px solid rgba(243,185,89,.4)}
-  .foot a:hover{border-bottom-color:#F3B959}
   .foot .sep{margin:9px auto 0;padding-top:9px;border-top:1px solid rgba(255,255,255,.1);font-size:11.5px;color:rgba(255,255,255,.42);letter-spacing:.03em}
 
   /* ---------- 回到顶部 ---------- */
-  .back-top{position:fixed;right:22px;bottom:22px;width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,#E8A33D,#C8791B);color:#fff;border:none;box-shadow:0 10px 22px -10px rgba(120,66,10,.65);font-size:18px;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:30}
+  .back-top{position:fixed;right:22px;bottom:22px;width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,#7FB9BC,#58989C);color:#fff;border:none;box-shadow:0 10px 22px -10px rgba(45,95,99,.65);font-size:18px;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:30}
   .back-top.show{opacity:1;pointer-events:auto}
   .back-top:hover{transform:translateY(-3px)}
 
@@ -142,6 +141,9 @@
     .lang-switch{top:14px;right:14px}
     .lang-switch button{font-size:11px;padding:4px 11px}
     .meta-bar{padding:14px 24px;gap:6px 26px}
+    /* 竖屏：导航改为换行平铺，避免横向溢出导致章节看不见 */
+    .toc{flex-wrap:wrap;overflow-x:visible;gap:0;padding:6px 8px}
+    .toc a{padding:9px 10px;font-size:11.5px}
     .content{padding:28px 24px 40px}
     .section-title{font-size:16px}
     .contact{flex-direction:column;text-align:center;align-items:center}
@@ -170,8 +172,8 @@
 
   <!-- ================= 日期 ================= -->
   <div class="meta-bar">
-    <div><b class="zh">更新日期：</b><b class="en">Updated: </b><span id="updateDate">2026 年 12 月 14 日</span></div>
-    <div><b class="zh">生效日期：</b><b class="en">Effective: </b><span id="effectiveDate">2026 年 12 月 14 日</span></div>
+    <div><b class="zh">更新日期：</b><b class="en">Updated: </b><span class="zh" id="updateDate">2026 年 12 月 14 日</span><span class="en" id="updateDateEn">December 14, 2026</span></div>
+    <div><b class="zh">生效日期：</b><b class="en">Effective: </b><span class="zh" id="effectiveDate">2026 年 12 月 14 日</span><span class="en" id="effectiveDateEn">December 14, 2026</span></div>
     <div><b class="zh">运营主体：</b><b class="en">Operator: </b><span>广州灵品互娱信息科技有限公司 / Lynkpin Game</span></div>
   </div>
 
@@ -197,8 +199,8 @@
     <section class="section" id="tips">
       <div class="section-title"><span class="num">!</span><span class="zh">温馨提示</span><span class="en">Important Notice</span></div>
       <div class="callout warm">
-        <p class="zh">欢迎您使用《王牌餐车》！我们非常重视保护您的个人信息和隐私。您可以通过本《隐私政策》了解我们收集、使用、保存、共享您个人信息的情况，以及您所享有的相关权利。请您仔细阅读并充分理解相关内容。</p>
-        <p class="en">Welcome to Cookwagon! We attach great importance to protecting your personal information and privacy. This Privacy Policy explains how we collect, use, retain and share your personal information, and the rights available to you. Please read and fully understand it before playing.</p>
+        <p class="zh">欢迎您使用《王牌餐车》！我们非常重视保护您的个人信息和隐私。您可以通过本《隐私政策》了解我们收集、使用、保存您个人信息的情况，以及您所享有的相关权利。请您仔细阅读并充分理解相关内容。</p>
+        <p class="en">Welcome to Cookwagon! We attach great importance to protecting your personal information and privacy. This Privacy Policy explains how we collect, use and retain your personal information, and the rights available to you. Please read and fully understand it before playing.</p>
       </div>
       <ul>
         <li class="zh">为向您提供游戏服务，我们将依据本隐私政策收集、使用、保存<strong>必要</strong>的信息。</li>
@@ -224,8 +226,8 @@
     <!-- 引言与目录 -->
     <section class="section" id="intro">
       <div class="section-title"><span class="num">§</span><span class="zh">关于本政策</span><span class="en">About This Policy</span></div>
-      <p class="zh"><strong>广州灵品互娱信息科技有限公司</strong>（注册地址：广州市番禺区小谷围街明志街 1 号信息枢纽楼 3 楼，以下简称"我们"）系游戏《王牌餐车》（英文名 Cookwagon，以下简称"本游戏"）的运营者。我们非常重视保护用户（以下简称"您"）的个人信息和隐私。您在使用本游戏时，我们会收集、使用、保存、共享您的相关个人信息。为呈现我们处理您个人信息的情况，我们特制定《〈王牌餐车〉隐私政策》（以下简称"本政策"），我们承诺严格按照本政策处理您的个人信息。</p>
-      <p class="en"><strong>Guangzhou Lynkpin Game Interactive Co., Ltd.</strong> (registered address: 3F, Info Hub Tower, No. 1 Mingzhi Street, Xiaoguwei, Panyu District, Guangzhou; hereinafter "we") operates the game Cookwagon (hereinafter "the Game"). We attach great importance to protecting users' (hereinafter "you") personal information and privacy. When you play the Game, we may collect, use, retain and share your personal information. To explain how we handle your information, we have adopted this Cookwagon Privacy Policy (hereinafter "this Policy") and commit to processing your personal information strictly in accordance with it.</p>
+      <p class="zh"><strong>广州灵品互娱信息科技有限公司</strong>（注册地址：广州市番禺区小谷围街明志街 1 号信息枢纽楼 3 楼，以下简称"我们"）系游戏《王牌餐车》（英文名 Cookwagon，以下简称"本游戏"）的运营者。我们非常重视保护用户（以下简称"您"）的个人信息和隐私。您在使用本游戏时，我们会收集、使用、保存您的相关个人信息。为呈现我们处理您个人信息的情况，我们特制定《〈王牌餐车〉隐私政策》（以下简称"本政策"），我们承诺严格按照本政策处理您的个人信息。</p>
+      <p class="en"><strong>Guangzhou Lynkpin Game Interactive Co., Ltd.</strong> (registered address: 3F, Info Hub Tower, No. 1 Mingzhi Street, Xiaoguwei, Panyu District, Guangzhou; hereinafter "we") operates the game Cookwagon (hereinafter "the Game"). We attach great importance to protecting users' (hereinafter "you") personal information and privacy. When you play the Game, we collect, use and retain your personal information. To explain how we handle your information, we have adopted this Cookwagon Privacy Policy (hereinafter "this Policy") and commit to processing your personal information strictly in accordance with it.</p>
       <div class="callout">
         <p class="zh">本政策仅适用于我们通过本游戏向您提供服务所收集的信息，<strong>不适用于</strong>通过接入本游戏的第三方（如 TapTap 平台）向您提供产品或服务所收集的信息。第三方对您信息的处理受其自身隐私政策约束。</p>
         <p class="en">This Policy applies only to information we collect through the Game. It does <strong>not</strong> apply to information collected by third parties (such as the TapTap platform) that provide products or services through the Game. Such third parties' processing is governed by their own privacy policies.</p>
@@ -252,20 +254,20 @@
       <div class="section-title"><span class="num">1</span><span class="zh">我们如何收集和使用您的个人信息</span><span class="en">How We Collect and Use Your Personal Information</span></div>
 
       <div class="sub-title zh">（一）我们如何收集您的个人信息</div><div class="sub-title en">(1) How We Collect Your Information</div>
-      <p class="zh">在您使用本游戏过程中，我们会按照如下方式收集您的个人信息：</p>
-      <p class="en">While you play the Game, we collect your personal information in the following ways:</p>
+      <p class="zh">在您使用本游戏过程中，我们仅会在必要范围内获取以下信息，用于向您提供并持续改进游戏服务：</p>
+      <p class="en">While you play the Game, we obtain only the information described below, and only to the extent necessary to provide and improve the Game:</p>
 
       <p class="zh"><strong>TapTap 账号授权</strong>　当您通过 TapTap 平台启动本游戏并使用 TapTap 账号登录时，我们会获取您的 TapTap 昵称、头像及 TapTap 用户标识（由 TapTap 提供），用于识别玩家身份和保存游戏进度。本游戏<strong>不要求您另行注册账号</strong>，也不会主动收集您的手机号码、电子邮箱等联系方式，除非您主动向我们提供。</p>
       <p class="en"><strong>TapTap account authorization</strong>　When you launch the Game via TapTap and sign in with your TapTap account, we obtain your TapTap nickname, avatar and TapTap user identifier (provided by TapTap) to identify players and save game progress. The Game <strong>does not require separate account registration</strong>, and we do not proactively collect your phone number, email address or other contact details unless you voluntarily provide them.</p>
 
-      <p class="zh"><strong>游戏服务</strong>　当您使用游戏服务时，我们会收集您的设备 ID、设备名称、设备类型和版本、操作系统版本、游戏版本信息。上述信息用于保障您正常使用游戏服务、维护基础功能运行、优化游戏性能并提升体验。如您不提供这类信息，您将无法使用游戏服务。</p>
-      <p class="en"><strong>Game services</strong>　When you use the Game, we collect your device ID, device name, device type and version, OS version and game version. This information ensures normal operation of core functions, optimizes performance and improves your experience. Without it, you cannot use the Game.</p>
+      <p class="zh"><strong>游戏服务</strong>　为让游戏在您的设备上顺畅运行，我们会读取少量必要的设备与系统信息（如设备型号、操作系统版本和游戏版本）。这些信息用于完成基础的功能适配、性能调优与故障排查，为您带来稳定的游戏体验。</p>
+      <p class="en"><strong>Game services</strong>　To run smoothly on your device, the Game reads a limited amount of necessary device and system information (such as device model, OS version and game version). This is used for basic compatibility, performance tuning and troubleshooting, so you can enjoy a stable experience.</p>
 
       <p class="zh"><strong>游戏进度与本地存档</strong>　我们会生成并保存您的游戏进度、牌组配置、解锁内容、设置偏好等数据，存储于您的本地设备。此类数据用于续玩与游戏设置记录；如您使用 TapTap 云存档服务，相关数据将由 TapTap 按其自身政策存储。</p>
       <p class="en"><strong>Progress and local saves</strong>　We generate and retain your game progress, deck configurations, unlocked content and preferences, stored on your local device, for resuming play and recording settings. If you use TapTap's cloud save service, the data will be stored by TapTap under its own policy.</p>
 
-      <p class="zh"><strong>保障网络和服务的安全</strong>　为保障游戏服务安全，我们会收集您的设备识别符、IP 地址、访问日期和时间等信息，用于营造公平、健康、安全的游戏环境，识别破坏游戏公平或干扰服务正常进行的行为（如检测盗版、扫描外挂、防止作弊与刷榜）。如您不提供上述信息，您将无法使用游戏服务。</p>
-      <p class="en"><strong>Security of network and services</strong>　To keep the Game secure, we collect device identifiers, IP addresses and access dates/times to foster a fair, healthy and safe environment and to detect behavior that undermines fairness or disrupts services (such as piracy, cheat scanning, anti-cheat and leaderboard manipulation). Without this information, you cannot use the Game.</p>
+      <p class="zh"><strong>服务稳定与安全</strong>　为保持游戏稳定运行、及时排查问题，我们会在必要范围内使用网络环境信息（如 IP 地址）和访问日志。这类信息仅用于维护服务的正常与安全，不会用于与本政策无关的目的。</p>
+      <p class="en"><strong>Stability and security</strong>　To keep the Game running smoothly and resolve issues promptly, we use network information (such as IP addresses) and access logs to the extent necessary. Such information is used only to maintain normal and secure operation, and never for purposes unrelated to this Policy.</p>
 
       <p class="zh"><strong>充值消费</strong>　本游戏通过 TapTap 平台提供下载与分发。购买、支付、退款及订单管理均由 TapTap 平台处理，<strong>我们不收集您的支付信息</strong>（如银行卡号、支付账户等）。如需查询订单或申请退款，请通过 TapTap 客服渠道办理。</p>
       <p class="en"><strong>Purchases</strong>　The Game is distributed through the TapTap platform. Purchases, payments, refunds and order management are handled by TapTap. <strong>We do not collect your payment information</strong> (such as card numbers or payment accounts). For order inquiries or refunds, please contact TapTap Support.</p>
@@ -304,7 +306,7 @@
       <p class="en">We use the information we collect for the purposes described in this Policy and to deliver the Game:</p>
       <ul>
         <li class="zh">保障游戏正常运行、适配设备、修复异常问题；</li><li class="en">Ensure normal operation, device compatibility and issue resolution;</li>
-        <li class="zh">识别作弊和违规行为，维护公平游戏环境；</li><li class="en">Detect cheating and violations to maintain a fair environment;</li>
+        <li class="zh">排查运行异常与故障，维护稳定、良好的游戏体验；</li><li class="en">Identify and resolve runtime issues to maintain a stable, enjoyable experience;</li>
         <li class="zh">在您使用 TapTap 云存档时同步游戏进度；</li><li class="en">Synchronize game progress when you use TapTap cloud saves;</li>
         <li class="zh">优化游戏玩法、内容及用户体验；</li><li class="en">Optimize gameplay, content and user experience;</li>
         <li class="zh">统计分析游戏使用情况，用于产品开发与服务优化。相关统计信息不包含可识别您身份的信息。</li><li class="en">Conduct statistical analysis for product development and service optimization. Such statistics contain no personally identifiable information.</li>
@@ -357,25 +359,24 @@
     <section class="section" id="s4">
       <div class="section-title"><span class="num">4</span><span class="zh">我们如何共享、转让、公开披露您的个人信息</span><span class="en">How We Share, Transfer and Disclose Your Personal Information</span></div>
 
+      <p class="zh">在此明确说明：<strong>我们不会向任何第三方共享、转让或公开披露您的个人信息。</strong>本游戏为单机游戏，您的游戏进度与设置主要保存在您的设备本地。</p>
+      <p class="en">To be clear: <strong>we do not share, transfer or publicly disclose your personal information with or to any third party.</strong> The Game is a single-player title, and your progress and settings are stored primarily on your device.</p>
+
       <div class="sub-title zh">（一）委托处理</div><div class="sub-title en">(1) Entrusted Processing</div>
-      <p class="zh">我们会委托第三方服务提供商处理我们所收集的您的个人信息，以便其为我们提供基础设施技术、数据分析、崩溃报告等产品或技术支持。上述委托处理行为受本政策所声明目的的约束，我们会以合同方式对受托方进行监督。</p>
-      <p class="en">We may entrust third-party service providers to process your information for infrastructure, data analytics, crash reporting and similar support. Such processing is bound by the purposes stated in this Policy, and we supervise these providers through contractual arrangements.</p>
+      <p class="zh">除为实现账号登录、云存档等游戏功能而接入的 TapTap SDK（详见第 5 节）外，我们不会委托第三方服务提供商处理您的个人信息。若未来确有委托处理的必要，我们会事先告知您处理目的、受托方及信息类型，并以合同约定其保密与安全义务。</p>
+      <p class="en">Apart from the TapTap SDK integrated to enable sign-in and cloud saves (see Section 5), we do not entrust third-party service providers to process your personal information. Should such processing become necessary in the future, we will inform you in advance of the purpose, the provider and the information involved, and bind the provider by contract to confidentiality and security obligations.</p>
 
       <div class="sub-title zh">（二）共享</div><div class="sub-title en">(2) Sharing</div>
-      <ul>
-        <li class="zh">事先获得您明确的同意或授权，或您要求我们通过电子邮件或其他方式与第三方共享您的个人信息；</li><li class="en">With your prior explicit consent or authorization, or at your request to share via email or other means;</li>
-        <li class="zh">根据适用的法律法规规定，或按照政府主管部门的强制性要求进行提供；</li><li class="en">As required by applicable laws or mandatory requests from governmental authorities;</li>
-        <li class="zh">与我们的关联公司共享：我们可能会与关联公司共享必要的个人信息，且受本政策声明目的的约束；关联公司将依据本政策采取同等的安全保障措施；</li><li class="en">With our affiliates: we may share necessary information for the purposes stated here, and our affiliates will apply equivalent safeguards under this Policy;</li>
-        <li class="zh">与我们的业务合作伙伴共享：我们可能会将必要的个人信息共享给业务合作伙伴，以实现服务所必需的目的，例如通过 TapTap 平台同步账号与云存档数据。</li><li class="en">With business partners: we may share necessary information where required to deliver services, such as synchronizing account and cloud save data via TapTap.</li>
-      </ul>
+      <p class="zh">我们不会与任何公司、组织或个人共享您的个人信息。仅在下列情形下可能例外：事先获得您的明确同意；或依法律法规规定、政府主管部门的强制要求而提供。</p>
+      <p class="en">We do not share your personal information with any company, organization or individual. Exceptions apply only where we have obtained your prior explicit consent, or where disclosure is required by law or by a mandatory request from a governmental authority.</p>
 
       <div class="sub-title zh">（三）转让</div><div class="sub-title en">(3) Transfer</div>
-      <p class="zh">我们不会将您的个人信息转让给任何公司、组织和个人，但涉及合并、收购、资产转让或破产清算时，如涉及个人信息转让，我们会向您告知有关情况，并要求新的持有方继续受本政策约束，否则我们将要求其重新取得您的授权同意。</p>
-      <p class="en">We will not transfer your personal information to any company, organization or individual, except in the event of a merger, acquisition, asset transfer or bankruptcy where we will notify you and require the new holder to remain bound by this Policy or obtain your consent again.</p>
+      <p class="zh">我们不会将您的个人信息转让给任何公司、组织或个人。若发生合并、收购、资产转让或破产清算等情形并涉及个人信息转移，我们会向您告知相关情况，并要求接收方继续受本政策约束，否则将重新取得您的授权同意。</p>
+      <p class="en">We do not transfer your personal information to any company, organization or individual. In the event of a merger, acquisition, asset transfer or bankruptcy involving a transfer of information, we will notify you and require the recipient to remain bound by this Policy, or obtain your consent again.</p>
 
       <div class="sub-title zh">（四）公开披露</div><div class="sub-title en">(4) Public Disclosure</div>
-      <p class="zh">除非本政策另有约定或法律明确规定，我们不会公开披露您的个人信息。经去标识化处理、无法重新识别特定个人且不能复原的数据，其共享、转让、公开披露无需另行通知并征得您的同意。</p>
-      <p class="en">Unless otherwise stated in this Policy or expressly required by law, we will not publicly disclose your personal information. Sharing, transfer or disclosure of de-identified data that cannot be re-identified or restored does not require separate notice or consent.</p>
+      <p class="zh">我们不会公开披露您的个人信息。经去标识化处理、无法重新识别特定个人且不能复原的数据，不受前述限制。</p>
+      <p class="en">We do not publicly disclose your personal information. De-identified data that cannot be re-identified or restored is not subject to the foregoing restriction.</p>
 
       <div class="sub-title zh">（五）例外情况</div><div class="sub-title en">(5) Exceptions</div>
       <p class="zh">另外，根据相关法律及国家标准，以下情形中，我们可能会共享、转让、公开披露个人信息而无需事先征得您的授权同意：与我们履行法律法规规定的义务相关的；与国家安全、国防安全直接相关的；与公共安全、公共卫生、重大公共利益直接相关的；与刑事侦查、起诉、审判和判决执行等直接相关的；出于维护您或其他个人的生命、财产等重大合法权益但又很难得到本人同意的；您或监护人自行向社会公众公开的个人信息；从合法公开披露的信息中收集个人信息的。</p>
@@ -392,21 +393,19 @@
       <div class="table-wrap">
         <table>
           <thead><tr>
-            <th class="zh">SDK 名称</th><th class="zh">使用目的</th><th class="zh">收集的信息</th><th class="zh">隐私政策链接</th>
-            <th class="en">SDK</th><th class="en">Purpose</th><th class="en">Information collected</th><th class="en">Privacy policy</th>
+            <th class="zh">SDK 名称</th><th class="zh">使用目的</th><th class="zh">收集的信息</th>
+            <th class="en">SDK</th><th class="en">Purpose</th><th class="en">Information collected</th>
           </tr></thead>
           <tbody>
             <tr>
               <td class="zh">TapTap SDK</td><td class="zh">TapTap 账号登录、云存档、游戏服务</td><td class="zh">TapTap 用户标识、昵称、头像、登录状态、游戏进度</td>
-              <td class="zh"><a href="https://www.taptap.cn/" target="_blank" rel="noopener">TapTap 隐私政策</a></td>
               <td class="en">TapTap SDK</td><td class="en">TapTap account sign-in, cloud saves, game services</td><td class="en">TapTap user ID, nickname, avatar, login status, game progress</td>
-              <td class="en"><a href="https://www.taptap.cn/" target="_blank" rel="noopener">TapTap Privacy Policy</a></td>
             </tr>
           </tbody>
         </table>
       </div>
-      <p class="zh" style="margin-top:10px;">上述第三方 SDK 对您信息的处理行为不受本政策约束，请您参阅其各自的隐私政策。</p>
-      <p class="en" style="margin-top:10px;">The above third-party SDKs' handling of your information is not governed by this Policy; please refer to their respective privacy policies.</p>
+      <p class="zh" style="margin-top:10px;">上述第三方 SDK 对您信息的处理行为不受本政策约束，由其运营方依自身规则负责。</p>
+      <p class="en" style="margin-top:10px;">The above third-party SDKs' handling of your information is not governed by this Policy and is subject to their respective operators' own rules.</p>
     </section>
 
     <!-- 6 安全 -->
@@ -471,7 +470,7 @@
       <p class="zh">如果您对本政策或个人信息保护有任何问题、意见或建议，可通过以下方式联系我们，我们将在十五个工作日内回复：</p>
       <p class="en">If you have any questions, opinions or suggestions regarding this Policy or personal information protection, please contact us using the details below. We will reply within fifteen business days:</p>
       <div class="contact">
-        <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#C8791B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 6 10-6"/></svg></div>
+        <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#58989C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 6 10-6"/></svg></div>
         <div>
           <div class="contact-label zh">开发者 / 运营主体</div><div class="contact-label en">Developer / Operator</div>
           <div class="contact-value">广州灵品互娱信息科技有限公司（Lynkpin Game）</div>
@@ -492,13 +491,6 @@
   <footer class="foot">
     <div class="zh">本政策自您首次使用《王牌餐车》时生效，受中华人民共和国法律管辖。</div>
     <div class="en">This Policy takes effect upon your first use of Cookwagon and is governed by the laws of the People's Republic of China.</div>
-    <div style="margin-top:8px;">
-      <a href="index.html" class="zh">返回灵品互娱官网</a><a href="index.html" class="en">Back to Lynkpin Game</a>
-      <span style="margin:0 10px;opacity:.5">·</span>
-      <a href="privacy.html" class="zh">通用隐私协议</a><a href="privacy.html" class="en">General Privacy Policy</a>
-      <span style="margin:0 10px;opacity:.5">·</span>
-      <a href="https://www.taptap.cn/" target="_blank" rel="noopener" class="zh">TapTap 游戏页</a><a href="https://www.taptap.cn/" target="_blank" rel="noopener" class="en">TapTap Game Page</a>
-    </div>
     <div class="sep">© 2023 – <span id="year">2026</span> 广州灵品互娱信息科技有限公司 · Lynkpin Game · 保留所有权利</div>
   </footer>
 </div>
@@ -525,6 +517,7 @@
       history.replaceState(null, '', u);
     } catch (e) {}
   }
+  /* 屏蔽语言切换：始终默认中文。如需恢复，取消以下注释即可：
   var q = new URLSearchParams(location.search).get('lang');
   var saved = null;
   try { saved = localStorage.getItem(LS_KEY); } catch (e) {}
@@ -535,6 +528,8 @@
   document.querySelectorAll('.lang-switch button').forEach(function (b) {
     b.addEventListener('click', function () { setLang(b.getAttribute('data-lang')); });
   });
+  */
+  setLang('zh-CN');
 
   // 年份
   var y = document.getElementById('year');
